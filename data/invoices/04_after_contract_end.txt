@@ -1,0 +1,8 @@
+Bluepeak IT Support
+Invoice number: BP-231
+Invoice date: 2026-10-31
+Currency: USD
+Item: Support hour | Qty: 10 | Unit price: 65.00 | Amount: 650.00
+Item: Rush fee | Qty: 1 | Unit price: 90.00 | Amount: 90.00
+Tax: 0.00
+Total: 740.00

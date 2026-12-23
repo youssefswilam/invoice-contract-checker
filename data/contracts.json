@@ -1,0 +1,6 @@
+[
+  {"vendor": "Northwind Cleaning Co", "currency": "USD", "start": "2026-01-01", "end": "2026-12-31", "max_invoice_total": "3000.00",
+   "rates": {"Office cleaning visit": "120.00", "Window cleaning": "250.00"}},
+  {"vendor": "Bluepeak IT Support", "currency": "USD", "start": "2026-03-01", "end": "2026-09-30", "max_invoice_total": "5000.00",
+   "rates": {"Support hour": "65.00", "On-site visit": "180.00"}}
+]

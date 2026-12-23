@@ -1,0 +1,7 @@
+Bluepeak IT Support
+Invoice number: BP-204
+Invoice date: 2026-06-30
+Currency: USD
+Item: Support hour | Qty: 20 | Unit price: 75.00 | Amount: 1500.00
+Tax: 0.00
+Total: 1500.00

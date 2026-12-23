@@ -1,0 +1,8 @@
+Northwind Cleaning Co
+Invoice number: NW-1001
+Invoice date: 2026-05-31
+Currency: USD
+Item: Office cleaning visit | Qty: 8 | Unit price: 120.00 | Amount: 960.00
+Item: Window cleaning | Qty: 1 | Unit price: 250.00 | Amount: 250.00
+Tax: 0.00
+Total: 1210.00
